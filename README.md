@@ -1,21 +1,44 @@
-# Panda Milk (Fabric 26.3)
+<p align="center">
+  <img src="src/main/resources/assets/pandamilk/icon.png" width="200" alt="Panda Milk">
+</p>
 
-Clic derecho con un **cubo vacío** sobre un **panda adulto** → **cubo de leche**.
-Igual que una vaca: sin tiempo de espera, las crías no dan leche y en creativo no se gasta el cubo.
-Funciona también si solo lo instalas en el servidor.
+<h1 align="center">Panda Milk</h1>
 
-## Compilar en NixOS
+<p align="center">
+  ¿No tienes vacas? Ordeña pandas. 🐼🥛<br>
+  <b>Minecraft 26.3 · Fabric</b>
+</p>
 
-Necesitas JDK 25:
+---
+
+## ¿Qué hace?
+
+Haz clic derecho con un **cubo vacío** sobre un **panda adulto** y obtendrás un **cubo de leche**, igual que con una vaca.
+
+- Sin tiempo de espera entre ordeños.
+- Los pandas bebé no dan leche.
+- En creativo no se gasta el cubo.
+- Funciona aunque solo esté instalado en el servidor.
+
+## Instalación
+
+1. Instala [Fabric Loader](https://fabricmc.net/use/) para Minecraft **26.3**.
+2. Descarga [Fabric API](https://modrinth.com/mod/fabric-api).
+3. Descarga **Panda Milk** desde Modrinth o desde la sección *Releases*.
+4. Pon ambos `.jar` en tu carpeta `mods`.
+
+## Compilar desde el código
+
+Necesitas **JDK 25**.
 
 ```bash
+git clone https://github.com/TU-USUARIO/panda-milk
 cd panda-milk
-nix shell nixpkgs#jdk25 --command ./gradlew build
+./gradlew build
 ```
 
-El mod queda en `build/libs/pandamilk-26.3-fabric-1.0.0.jar`.
-Cópialo a la carpeta `mods` de tu instancia 26.3 en PrismLauncher (necesita Fabric API).
+El mod queda en `build/libs/`.
 
-## Versiones
-- Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.161.0+26.3
-- Loom `net.fabricmc.fabric-loom` 1.17-SNAPSHOT, Gradle 9.7.1
+## Licencia
+
+[MIT](LICENSE)

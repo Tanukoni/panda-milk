@@ -15,10 +15,7 @@
 
 Haz clic derecho con un **cubo vacío** sobre un **panda adulto** y obtendrás un **cubo de leche**, igual que con una vaca.
 
-- Sin tiempo de espera entre ordeños.
-- Los pandas bebé no dan leche.
-- En creativo no se gasta el cubo.
-- Funciona aunque solo esté instalado en el servidor.
+Y eso es todo el mod.
 
 ## Instalación
 
